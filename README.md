@@ -1,19 +1,19 @@
 # AWS CloudWatch Monitoring: EC2 Telemetry & Custom Dashboards
 
 ## Table of Contents
-- [Introduction to Cloud Infrastructure Monitoring](#-introduction-to-cloud-infrastructure-monitoring)
-- [Project Overview](#-project-overview)
-- [Objective](#-objective)
-- [Lab Specifications & Environment Baseline](#️-lab-specifications--environment-baseline)
-- [Telemetry & Monitoring Architecture (ASCII Diagram)](#-telemetry--monitoring-architecture)
-- [Step-by-Step Implementation](#-step-by-step-implementation)
+- [Introduction to Cloud Infrastructure Monitoring](#introduction-to-cloud-infrastructure-monitoring)
+- [Project Overview](#project-overview)
+- [Objective](#objective)
+- [Lab Specifications & Environment Baseline](#️lab-specifications--environment-baseline)
+- [Telemetry & Monitoring Architecture (ASCII Diagram)](#telemetry--monitoring-architecture)
+- [Step-by-Step Implementation](#step-by-step-implementation)
   - [Phase 1: AWS Console Access & EC2 Target Provisioning](#phase-1-aws-console-access--ec2-target-provisioning)
   - [Phase 2: Security Group Rules & Automated Apache Bootstrapping](#phase-2-security-group-rules--automated-apache-bootstrapping)
   - [Phase 3: CloudWatch Service Navigation & Custom Dashboard Creation](#phase-3-cloudwatch-service-navigation--custom-dashboard-creation)
   - [Phase 4: Configuring CPU & Network Telemetry Widgets](#phase-4-configuring-cpu--network-telemetry-widgets)
   - [Phase 5: Live Telemetry Validation & Resource Cleanup](#phase-5-live-telemetry-validation--resource-cleanup)
-- [Operational Takeaways & Monitoring Best Practices](#-operational-takeaways--monitoring-best-practices)
-- [Disclaimer](#️-disclaimer)
+- [Operational Takeaways & Monitoring Best Practices](#operational-takeaways--monitoring-best-practices)
+- [Disclaimer](#️disclaimer)
 
 ---
 
